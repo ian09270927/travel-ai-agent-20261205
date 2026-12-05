@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "data_mode": "mock",
+  "is_mock": true,
+  "queried_on": "2026-12-05",
+  "mock_notice": "純模擬結構範例；日期為示範整理日，未查詢官方來源，不可作為旅遊建議或可售商品。",
+  "records": [
+    {
+      "id": "MOCK-RESEARCH-001",
+      "type": "景點",
+      "name": "模擬景點：慢步花園",
+      "region": { "country": "台灣", "city": "模擬地區" },
+      "features": ["模擬的戶外休憩空間"],
+      "suitable_audiences": ["親子", "情侶", "熟齡"],
+      "audience_assessment": {
+        "basis": "模擬企劃假設",
+        "reason": "示範如何記錄不同客群的推薦理由。",
+        "conditions": ["步行距離、設施、開放與無障礙條件均待確認"]
+      },
+      "activity_dates": { "start": null, "end": null, "source_id": null, "note": "非真實活動資料" },
+      "price": null,
+      "opening_hours": null,
+      "transport_schedule": null,
+      "source": {
+        "id": "MOCK-S01",
+        "publisher": "模擬資料，無實際發布者",
+        "url": null,
+        "queried_on": "2026-12-05",
+        "updated_at": null,
+        "access_status": "未查詢；日期僅為模擬整理日"
+      },
+      "queried_on": "2026-12-05",
+      "is_mock": true,
+      "mock_fields": ["name", "region", "features", "suitable_audiences", "audience_assessment", "source", "queried_on"],
+      "mock_notice": "本筆為虛構範例，不代表真實地點或官方查證。",
+      "pending_confirmation": ["所有營運條件待確認；不得當成真實景點推薦"]
+    }
+  ]
+}

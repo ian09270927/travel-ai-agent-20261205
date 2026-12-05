@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "id": "MOCK-REQUEST-001",
+  "is_mock": true,
+  "mock_notice": "去識別模擬需求，不是真實客戶或市場調查。",
+  "audience": "親子",
+  "departure_date": null,
+  "days": 2,
+  "regions": [],
+  "budget_per_person_twd": { "max": 6000, "currency": "TWD", "unit": "每人整趟" },
+  "styles": ["自然", "輕鬆"],
+  "mobility_needs": ["希望保留休息時間；模擬偏好"],
+  "pending_confirmation": ["出發日", "地區", "實際人數與年齡需求", "交通與住宿", "預算包含項目"]
+}

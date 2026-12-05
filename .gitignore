@@ -1,0 +1,24 @@
+# 本機秘密；即使被忽略也不得放進前端
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+service-account*.json
+
+# 客戶個資與本機工作資料
+private/
+*.local.json
+.build/
+node_modules/
+dist/
+*.log
+Thumbs.db
+.DS_Store
+
+
+# 本機瀏覽器測試與各期工作快照，不提交至GitHub
+.playwright-cli/
+/output/playwright/
+/content-runs/*/

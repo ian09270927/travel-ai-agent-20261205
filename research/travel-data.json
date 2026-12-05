@@ -1,0 +1,721 @@
+{
+  "schema_version": "1.0",
+  "data_mode": "official_web_research",
+  "execution_mode": "live-research",
+  "is_mock": false,
+  "queried_on": "2026-12-05",
+  "timezone": "Asia/Taipei",
+  "status": "研究完成；出團條件仍待確認",
+  "verification_status_legend": {
+    "已驗證": "已開啟官方原頁核對 verified_fields；未知營運條件仍列 pending_confirmation，不代表可直接出團。",
+    "待確認": "有真實官方資料，但存在阻礙下游參與安排的關鍵缺口；保留證據並暫不作可參加／可售宣傳。",
+    "模擬": "未作真實查證的示範，必須 is_mock=true、來源URL=null，獨立存放；本批沒有模擬資料。"
+  },
+  "summary": {
+    "records": 9,
+    "attractions": 6,
+    "events": 3,
+    "verification_status_counts": {
+      "已驗證": 8,
+      "待確認": 1,
+      "模擬": 0
+    }
+  },
+  "scope_note": "台灣跨地區初步研究；未指定旅行日期，不是即時營運服務或正式報價。",
+  "records": [
+    {
+      "id": "TW-001",
+      "type": "景點",
+      "name": "國立海洋科技博物館",
+      "region": {
+        "country": "台灣",
+        "city": "基隆市",
+        "district": "中正區"
+      },
+      "features": [
+        "位於八斗子，以海洋知識與教育展示為核心。",
+        "主題館包含海洋科學、海洋文化等展覽及兒童體驗內容。"
+      ],
+      "suitable_audiences": [
+        "親子",
+        "熟齡"
+      ],
+      "audience_assessment": {
+        "basis": "依 S01 已開啟正文的特色作企劃推論，非官方客群認證。",
+        "reason": "親子可用海洋主題安排共同學習；熟齡可依興趣選館，採分段參觀。",
+        "conditions": "兒童體驗的年齡與場次、跨館步行及輔具動線待確認；不能把網站友善標籤視為每條路線皆適用。"
+      },
+      "verification_status": "已驗證",
+      "verification_scope": "已核對名稱、地區與特色；活動另核對列明的日期。此狀態不代表核價、庫存或出團確認。",
+      "verified_fields": [
+        "name",
+        "region",
+        "features"
+      ],
+      "activity_dates": {
+        "start": null,
+        "end": null,
+        "source_id": "S01",
+        "note": "一般景點，未指定活動檔期；null 不代表全年開放。",
+        "status": "不適用"
+      },
+      "price": null,
+      "opening_hours": null,
+      "transport_schedule": null,
+      "operational_note": "未完成即時營運條件專項核對；null 不代表免費、休館或沒有交通服務。",
+      "source": {
+        "id": "S01",
+        "title": "國立海洋科技博物館｜觀光景點",
+        "publisher": "交通部觀光署",
+        "url": "https://www.taiwan.net.tw/m1.aspx?id=A12-00221&sNo=0001016",
+        "queried_on": "2026-12-05",
+        "updated_at": null,
+        "record_id": "A12-00221",
+        "access_status": "已開啟公開原頁正文"
+      },
+      "evidence": [
+        {
+          "source_id": "S01",
+          "queried_on": "2026-12-05",
+          "supports": [
+            "name",
+            "region",
+            "features"
+          ],
+          "summary": "正文列八斗子位置、家庭教育取向、海洋展廳與兒童體驗區；地址為基隆市中正區北寧路367號。"
+        }
+      ],
+      "queried_on": "2026-12-05",
+      "is_mock": false,
+      "pending_confirmation": [
+        "正式出發日與人數尚未指定；應於出發前複查臨時公告。",
+        "票種與價格、交通班次未完成專項核對，相關欄位保留 null。",
+        "個別旅客的行動能力、輪椅／推車動線及休息安排需再確認。",
+        "實際開放／休館或活動場次時段待確認；未把一般介紹當作出發當日營運保證。"
+      ],
+      "promotion_status": "研究候選；非正式商品，出團條件待確認"
+    },
+    {
+      "id": "TW-002",
+      "type": "景點",
+      "name": "大溪老街",
+      "region": {
+        "country": "台灣",
+        "city": "桃園市",
+        "district": "大溪區"
+      },
+      "features": [
+        "老街涵蓋和平路、中山路與中央路一帶歷史街屋。",
+        "可觀察街屋牌樓、紅磚與裝飾立面。"
+      ],
+      "suitable_audiences": [
+        "親子",
+        "情侶",
+        "熟齡"
+      ],
+      "audience_assessment": {
+        "basis": "依 S02 已開啟正文的特色作企劃推論，非官方客群認證。",
+        "reason": "親子可做建築觀察；情侶可安排街區散步；熟齡可按文化興趣縮短路線。",
+        "conditions": "老街不等於所有店家同時營業；人潮、路面、步行與休息位置需再確認，不承諾無障礙。"
+      },
+      "verification_status": "已驗證",
+      "verification_scope": "已核對名稱、地區與特色；活動另核對列明的日期。此狀態不代表核價、庫存或出團確認。",
+      "verified_fields": [
+        "name",
+        "region",
+        "features"
+      ],
+      "activity_dates": {
+        "start": null,
+        "end": null,
+        "source_id": "S02",
+        "note": "一般景點，未指定活動檔期；null 不代表全年開放。",
+        "status": "不適用"
+      },
+      "price": null,
+      "opening_hours": null,
+      "transport_schedule": null,
+      "operational_note": "未完成即時營運條件專項核對；null 不代表免費、休館或沒有交通服務。",
+      "source": {
+        "id": "S02",
+        "title": "大溪老街｜觀光景點",
+        "publisher": "交通部觀光署",
+        "url": "https://www.taiwan.net.tw/m1.aspx?id=2488&sno=0001016",
+        "queried_on": "2026-12-05",
+        "updated_at": null,
+        "record_id": "2488",
+        "access_status": "已開啟公開原頁正文"
+      },
+      "evidence": [
+        {
+          "source_id": "S02",
+          "queried_on": "2026-12-05",
+          "supports": [
+            "name",
+            "region",
+            "features"
+          ],
+          "summary": "正文描述三條老街及街屋、牌樓立面；地址欄列桃園市大溪區和平路、中山路。"
+        }
+      ],
+      "queried_on": "2026-12-05",
+      "is_mock": false,
+      "pending_confirmation": [
+        "正式出發日與人數尚未指定；應於出發前複查臨時公告。",
+        "票種與價格、交通班次未完成專項核對，相關欄位保留 null。",
+        "個別旅客的行動能力、輪椅／推車動線及休息安排需再確認。",
+        "實際開放／休館或活動場次時段待確認；未把一般介紹當作出發當日營運保證。"
+      ],
+      "promotion_status": "研究候選；非正式商品，出團條件待確認"
+    },
+    {
+      "id": "TW-003",
+      "type": "景點",
+      "name": "向山行政暨遊客中心",
+      "region": {
+        "country": "台灣",
+        "city": "南投縣",
+        "district": "魚池鄉"
+      },
+      "features": [
+        "日月潭畔的清水模建築，結合湖景與地景設計。",
+        "官方列有旅遊諮詢、展館與親子／友善服務設施。"
+      ],
+      "suitable_audiences": [
+        "親子",
+        "情侶",
+        "熟齡"
+      ],
+      "audience_assessment": {
+        "basis": "依 S03 已開啟正文的特色作企劃推論，非官方客群認證。",
+        "reason": "親子可將遊客中心作資訊與休息節點；情侶可賞建築湖景；熟齡可採短程停留。",
+        "conditions": "湖畔戶外動線依天候與體能調整；友善設施清單不保證所有延伸路線可通行，租借與使用狀況需再詢問。"
+      },
+      "verification_status": "已驗證",
+      "verification_scope": "已核對名稱、地區與特色；活動另核對列明的日期。此狀態不代表核價、庫存或出團確認。",
+      "verified_fields": [
+        "name",
+        "region",
+        "features",
+        "opening_hours"
+      ],
+      "activity_dates": {
+        "start": null,
+        "end": null,
+        "source_id": "S03",
+        "note": "一般景點，未指定活動檔期；null 不代表全年開放。",
+        "status": "不適用"
+      },
+      "price": null,
+      "opening_hours": {
+        "text": "週一至週日09:00–17:00；遇天災停班停課或修整工程暫停服務，依最新公告。"
+      },
+      "transport_schedule": null,
+      "operational_note": "未完成即時營運條件專項核對；null 不代表免費、休館或沒有交通服務。",
+      "source": {
+        "id": "S03",
+        "title": "向山行政暨遊客中心",
+        "publisher": "交通部觀光署日月潭國家風景區管理處",
+        "url": "https://www.sunmoonlake.gov.tw/zh-tw/Attractions/Attractions?A=20&Id=78&P=1",
+        "queried_on": "2026-12-05",
+        "updated_at": null,
+        "record_id": "78",
+        "access_status": "已開啟公開原頁正文"
+      },
+      "evidence": [
+        {
+          "source_id": "S03",
+          "queried_on": "2026-12-05",
+          "supports": [
+            "name",
+            "region",
+            "features"
+          ],
+          "summary": "原頁列魚池鄉中山路599號、清水模與湖畔地景特色，設施表含展館、諮詢、親子廁所等。"
+        }
+      ],
+      "queried_on": "2026-12-05",
+      "is_mock": false,
+      "pending_confirmation": [
+        "正式出發日與人數尚未指定；應於出發前複查臨時公告。",
+        "票種與價格、交通班次未完成專項核對，相關欄位保留 null。",
+        "個別旅客的行動能力、輪椅／推車動線及休息安排需再確認。"
+      ],
+      "promotion_status": "研究候選；非正式商品，出團條件待確認",
+      "field_evidence": {
+        "opening_hours": {
+          "source_id": "S03",
+          "queried_on": "2026-12-05",
+          "scope": "向山行政暨遊客中心服務時間，不適用周邊所有設施。"
+        }
+      }
+    },
+    {
+      "id": "TW-004",
+      "type": "景點",
+      "name": "國立自然科學博物館",
+      "region": {
+        "country": "台灣",
+        "city": "臺中市",
+        "district": "北區"
+      },
+      "features": [
+        "以生活化的自然科學展示與動手學習為特色。"
+      ],
+      "suitable_audiences": [
+        "親子",
+        "熟齡"
+      ],
+      "audience_assessment": {
+        "basis": "依 S04 已開啟正文的特色作企劃推論，非官方客群認證。",
+        "reason": "親子可依兒童興趣選擇科學主題；熟齡可安排主題式參觀並保留休息。",
+        "conditions": "本筆限定臺中北區館本部，不將館外園區混為同一地點；展區開放、票種、步行與體驗年齡需另查。"
+      },
+      "verification_status": "已驗證",
+      "verification_scope": "已核對名稱、地區與特色；活動另核對列明的日期。此狀態不代表核價、庫存或出團確認。",
+      "verified_fields": [
+        "name",
+        "region",
+        "features"
+      ],
+      "activity_dates": {
+        "start": null,
+        "end": null,
+        "source_id": "S04",
+        "note": "一般景點，未指定活動檔期；null 不代表全年開放。",
+        "status": "不適用"
+      },
+      "price": null,
+      "opening_hours": null,
+      "transport_schedule": null,
+      "operational_note": "未完成即時營運條件專項核對；null 不代表免費、休館或沒有交通服務。",
+      "source": {
+        "id": "S04",
+        "title": "國立自然科學博物館｜觀光開放資料",
+        "publisher": "臺中市政府觀光旅遊局；交通部觀光署開放資料平台",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_387000000a_000418",
+        "queried_on": "2026-12-05",
+        "updated_at": "2026-03-03T10:46:33+08:00",
+        "record_id": "Attraction_387000000A_000418",
+        "access_status": "已開啟公開資料頁，並成功讀取頁面所提供的公開 JSON 下載端點",
+        "data_url": "https://media.taiwan.net.tw/zh-tw/portal/travel/json/attraction_387000000a_000418"
+      },
+      "evidence": [
+        {
+          "source_id": "S04",
+          "queried_on": "2026-12-05",
+          "supports": [
+            "name",
+            "region",
+            "features"
+          ],
+          "summary": "公開資料頁與 JSON 均列名稱、臺中市北區館前路一號及自然科學生活化、動手學習描述；營運時間、費用、交通欄為空。"
+        }
+      ],
+      "queried_on": "2026-12-05",
+      "is_mock": false,
+      "pending_confirmation": [
+        "正式出發日與人數尚未指定；應於出發前複查臨時公告。",
+        "票種與價格、交通班次未完成專項核對，相關欄位保留 null。",
+        "個別旅客的行動能力、輪椅／推車動線及休息安排需再確認。",
+        "實際開放／休館或活動場次時段待確認；未把一般介紹當作出發當日營運保證。"
+      ],
+      "promotion_status": "研究候選；非正式商品，出團條件待確認"
+    },
+    {
+      "id": "TW-005",
+      "type": "景點",
+      "name": "奇美博物館",
+      "region": {
+        "country": "台灣",
+        "city": "臺南市",
+        "district": "仁德區"
+      },
+      "features": [
+        "典藏與展示涵蓋西洋藝術、樂器、兵器與自然史。",
+        "館舍與戶外園區採西洋古典美學風格。"
+      ],
+      "suitable_audiences": [
+        "親子",
+        "情侶",
+        "熟齡"
+      ],
+      "audience_assessment": {
+        "basis": "依 S05 已開啟正文的特色作企劃推論，非官方客群認證。",
+        "reason": "親子可選藝術或自然史主題；情侶可結合展覽與建築觀賞；熟齡可依興趣安排館內節奏。",
+        "conditions": "特展、活動與戶外設施可能另有規則；館方參觀頁本次無法取得正文，門票、即時休館與設施狀況仍待確認。"
+      },
+      "verification_status": "已驗證",
+      "verification_scope": "已核對名稱、地區與特色；活動另核對列明的日期。此狀態不代表核價、庫存或出團確認。",
+      "verified_fields": [
+        "name",
+        "region",
+        "features"
+      ],
+      "activity_dates": {
+        "start": null,
+        "end": null,
+        "source_id": "S05",
+        "note": "一般景點，未指定活動檔期；null 不代表全年開放。",
+        "status": "不適用"
+      },
+      "price": null,
+      "opening_hours": null,
+      "transport_schedule": null,
+      "operational_note": "未完成即時營運條件專項核對；null 不代表免費、休館或沒有交通服務。",
+      "source": {
+        "id": "S05",
+        "title": "奇美博物館｜觀光景點",
+        "publisher": "交通部觀光署",
+        "url": "https://www.taiwan.net.tw/m1.aspx?id=2574&sNo=0001016",
+        "queried_on": "2026-12-05",
+        "updated_at": null,
+        "record_id": "2574",
+        "access_status": "已開啟公開原頁正文"
+      },
+      "evidence": [
+        {
+          "source_id": "S05",
+          "queried_on": "2026-12-05",
+          "supports": [
+            "name",
+            "region",
+            "features"
+          ],
+          "summary": "觀光署原頁列仁德區地址、四類主要典藏與西洋古典風格園區；本筆未採用搜尋摘要的館方票價與公告。"
+        }
+      ],
+      "queried_on": "2026-12-05",
+      "is_mock": false,
+      "pending_confirmation": [
+        "正式出發日與人數尚未指定；應於出發前複查臨時公告。",
+        "票種與價格、交通班次未完成專項核對，相關欄位保留 null。",
+        "個別旅客的行動能力、輪椅／推車動線及休息安排需再確認。",
+        "實際開放／休館或活動場次時段待確認；未把一般介紹當作出發當日營運保證。"
+      ],
+      "promotion_status": "研究候選；非正式商品，出團條件待確認"
+    },
+    {
+      "id": "TW-006",
+      "type": "景點",
+      "name": "駁二藝術特區",
+      "region": {
+        "country": "台灣",
+        "city": "高雄市",
+        "district": "鹽埕區"
+      },
+      "features": [
+        "港區倉庫轉為藝文空間，分大義、大勇與蓬萊倉庫群。",
+        "內容涵蓋展覽、公共藝術、音樂及文創。"
+      ],
+      "suitable_audiences": [
+        "親子",
+        "情侶",
+        "熟齡"
+      ],
+      "audience_assessment": {
+        "basis": "依 S06 已開啟正文的特色作企劃推論，非官方客群認證。",
+        "reason": "親子可做公共藝術觀察；情侶可安排藝文散步；熟齡可選單一倉庫群減少移動。",
+        "conditions": "個別展覽、場館、入場年齡與費用分別確認；戶外遮蔭、步行與休息需求不能由園區名稱推定。"
+      },
+      "verification_status": "已驗證",
+      "verification_scope": "已核對名稱、地區與特色；活動另核對列明的日期。此狀態不代表核價、庫存或出團確認。",
+      "verified_fields": [
+        "name",
+        "region",
+        "features"
+      ],
+      "activity_dates": {
+        "start": null,
+        "end": null,
+        "source_id": "S06",
+        "note": "一般景點，未指定活動檔期；null 不代表全年開放。",
+        "status": "不適用"
+      },
+      "price": null,
+      "opening_hours": null,
+      "transport_schedule": null,
+      "operational_note": "未完成即時營運條件專項核對；null 不代表免費、休館或沒有交通服務。",
+      "source": {
+        "id": "S06",
+        "title": "駁二藝術特區｜觀光景點",
+        "publisher": "交通部觀光署",
+        "url": "https://www.taiwan.net.tw/m1.aspx?id=A12-00229&sNo=0001016",
+        "queried_on": "2026-12-05",
+        "updated_at": null,
+        "record_id": "A12-00229",
+        "access_status": "已開啟公開原頁正文"
+      },
+      "evidence": [
+        {
+          "source_id": "S06",
+          "queried_on": "2026-12-05",
+          "supports": [
+            "name",
+            "region",
+            "features"
+          ],
+          "summary": "正文描述高雄港邊倉庫群轉型與展演種類；地址欄為高雄市鹽埕區大勇路1號。"
+        }
+      ],
+      "queried_on": "2026-12-05",
+      "is_mock": false,
+      "pending_confirmation": [
+        "正式出發日與人數尚未指定；應於出發前複查臨時公告。",
+        "票種與價格、交通班次未完成專項核對，相關欄位保留 null。",
+        "個別旅客的行動能力、輪椅／推車動線及休息安排需再確認。",
+        "實際開放／休館或活動場次時段待確認；未把一般介紹當作出發當日營運保證。"
+      ],
+      "promotion_status": "研究候選；非正式商品，出團條件待確認"
+    },
+    {
+      "id": "TW-007",
+      "type": "活動",
+      "name": "2026大鵬灣暖冬派對",
+      "region": {
+        "country": "台灣",
+        "city": "屏東縣",
+        "district": "東港鎮"
+      },
+      "features": [
+        "官方規劃音樂野餐、沙灘活動與運動，結合市集。"
+      ],
+      "suitable_audiences": [
+        "親子",
+        "情侶"
+      ],
+      "audience_assessment": {
+        "basis": "依 S07 已開啟正文的特色作企劃推論，非官方客群認證。",
+        "reason": "親子可依年齡選戶外活動；情侶可將音樂與市集作冬季旅遊切角。",
+        "conditions": "沙灘運動不等於適合幼兒或所有體能；每日節目、實際集合點、雨備與報名條件尚未核實，不得直接售賣。"
+      },
+      "verification_status": "待確認",
+      "verification_scope": "已核對名稱、地區與特色；活動另核對列明的日期。此狀態不代表核價、庫存或出團確認。",
+      "verified_fields": [
+        "name",
+        "region",
+        "features",
+        "activity_dates"
+      ],
+      "activity_dates": {
+        "start": "2026-12-12",
+        "end": "2026-12-20",
+        "source_id": "S07",
+        "note": "只有12/12、12/13、12/19、12/20四個公告活動日；起訖為包絡範圍，12/14至12/18不在已公告活動日內。",
+        "status": "尚未開始",
+        "is_continuous": false,
+        "confirmed_dates": [
+          "2026-12-12",
+          "2026-12-13",
+          "2026-12-19",
+          "2026-12-20"
+        ]
+      },
+      "price": null,
+      "opening_hours": null,
+      "transport_schedule": null,
+      "operational_note": "未完成即時營運條件專項核對；null 不代表免費、休館或沒有交通服務。",
+      "source": {
+        "id": "S07",
+        "title": "2026大鵬灣暖冬派對｜觀光活動",
+        "publisher": "交通部觀光署；主辦為大鵬灣國家風景區管理處",
+        "url": "https://www.taiwan.net.tw/m1.aspx?lid=081886&sNo=0001019",
+        "queried_on": "2026-12-05",
+        "updated_at": null,
+        "record_id": "081886",
+        "access_status": "已開啟公開原頁正文"
+      },
+      "evidence": [
+        {
+          "source_id": "S07",
+          "queried_on": "2026-12-05",
+          "supports": [
+            "name",
+            "region",
+            "features",
+            "activity_dates"
+          ],
+          "summary": "原頁列2026/12/12-13與12/19-20，主辦為大鵬灣管理處；地址列東港鎮大潭路169號，正文提青洲灣活動概念，不能據此把地址當成已核對的每場會場。"
+        }
+      ],
+      "queried_on": "2026-12-05",
+      "is_mock": false,
+      "pending_confirmation": [
+        "官方列址與正文活動場景未形成明確會場對照；每場地點、時段、報名條件與雨備待主辦確認。",
+        "正式出發日與人數尚未指定；應於出發前複查臨時公告。",
+        "票種與價格、交通班次未完成專項核對，相關欄位保留 null。",
+        "個別旅客的行動能力、輪椅／推車動線及休息安排需再確認。",
+        "實際開放／休館或活動場次時段待確認；未把一般介紹當作出發當日營運保證。"
+      ],
+      "promotion_status": "暫不作可參加／可售宣傳；須先確認實際會場與每日活動"
+    },
+    {
+      "id": "TW-008",
+      "type": "活動",
+      "name": "2026嘉義市國際管樂節",
+      "region": {
+        "country": "台灣",
+        "city": "嘉義市",
+        "district": null
+      },
+      "features": [
+        "以管樂演出為主，包含踩街、晚會及室內外音樂會等形式。"
+      ],
+      "suitable_audiences": [
+        "親子",
+        "情侶",
+        "熟齡"
+      ],
+      "audience_assessment": {
+        "basis": "依 S08 已開啟正文的特色作企劃推論，非官方客群認證。",
+        "reason": "親子可挑選適齡音樂欣賞；情侶可安排音樂約會；熟齡可優先挑有座位且交通易安排的場次。",
+        "conditions": "本筆為系列活動，場次與場館未逐一核對；不保證每日演出、有座位、免費或可入場。中央噴水池為官方列示地點之一，不代表全部會場。"
+      },
+      "verification_status": "已驗證",
+      "verification_scope": "已核對名稱、地區與特色；活動另核對列明的日期。此狀態不代表核價、庫存或出團確認。",
+      "verified_fields": [
+        "name",
+        "region",
+        "features",
+        "activity_dates"
+      ],
+      "activity_dates": {
+        "start": "2026-12-18",
+        "end": "2027-01-01",
+        "source_id": "S08",
+        "note": "系列公告期間；精確參與日需另核對節目表，不代表每天或所有場地有演出。",
+        "status": "尚未開始",
+        "is_continuous": null,
+        "requires_session_check": true
+      },
+      "price": null,
+      "opening_hours": null,
+      "transport_schedule": null,
+      "operational_note": "未完成即時營運條件專項核對；null 不代表免費、休館或沒有交通服務。",
+      "source": {
+        "id": "S08",
+        "title": "2026嘉義市國際管樂節｜觀光活動",
+        "publisher": "交通部觀光署；主辦為嘉義市政府",
+        "url": "https://www.taiwan.net.tw/m1.aspx?lid=081708&sNo=0001019",
+        "queried_on": "2026-12-05",
+        "updated_at": null,
+        "record_id": "081708",
+        "access_status": "已開啟公開原頁正文"
+      },
+      "evidence": [
+        {
+          "source_id": "S08",
+          "queried_on": "2026-12-05",
+          "supports": [
+            "name",
+            "region",
+            "features",
+            "activity_dates"
+          ],
+          "summary": "活動頁列2026-12-18至2027-01-01、嘉義市政府主辦，說明踩街、晚會與室內外音樂會；頁面地址列西區中央噴水池。"
+        }
+      ],
+      "queried_on": "2026-12-05",
+      "is_mock": false,
+      "pending_confirmation": [
+        "正式出發日與人數尚未指定；應於出發前複查臨時公告。",
+        "票種與價格、交通班次未完成專項核對，相關欄位保留 null。",
+        "個別旅客的行動能力、輪椅／推車動線及休息安排需再確認。",
+        "實際開放／休館或活動場次時段待確認；未把一般介紹當作出發當日營運保證。"
+      ],
+      "promotion_status": "研究候選；非正式商品，出團條件待確認"
+    },
+    {
+      "id": "TW-009",
+      "type": "活動",
+      "name": "2026山谷燈光節（梨山場）",
+      "region": {
+        "country": "台灣",
+        "city": "臺中市",
+        "district": "和平區"
+      },
+      "features": [
+        "梨山場以雪松燈飾及高山景觀作光環境主題。",
+        "場域包含梨山賓館前廣場、梨山遊客中心周邊與觀景台。"
+      ],
+      "suitable_audiences": [
+        "親子",
+        "情侶",
+        "熟齡"
+      ],
+      "audience_assessment": {
+        "basis": "依 S09 已開啟正文的特色作企劃推論，非官方客群認證。",
+        "reason": "情侶可安排賞燈；親子可選短程夜間觀賞；熟齡僅在能適應山區環境、夜間移動且交通確認後考慮。",
+        "conditions": "山區夜間保暖、行動能力、健康適應與交通路況需先確認；不保證任何聯外路線當日可通行。不可把已結束谷關場混當梨山場。"
+      },
+      "verification_status": "已驗證",
+      "verification_scope": "已核對名稱、地區與特色；活動另核對列明的日期。此狀態不代表核價、庫存或出團確認。",
+      "verified_fields": [
+        "name",
+        "region",
+        "features",
+        "activity_dates",
+        "opening_hours"
+      ],
+      "activity_dates": {
+        "start": "2026-12-05",
+        "end": "2027-01-03",
+        "source_id": "S09",
+        "note": "本筆僅梨山場；官網頁首9/4至翌年1/3是整體活動包絡期間，不能作為梨山起日。谷關場已於11/1結束。",
+        "status": "公告期間內",
+        "scope": "梨山場",
+        "is_continuous": true,
+        "related_expired_session": {
+          "name": "谷關場",
+          "start": "2026-09-04",
+          "end": "2026-11-01",
+          "status": "已結束"
+        }
+      },
+      "price": null,
+      "opening_hours": {
+        "text": "梨山燈區每日17:00–21:00；僅限已公告梨山展期，異動以主辦公告為準。"
+      },
+      "transport_schedule": null,
+      "operational_note": "未完成即時營運條件專項核對；null 不代表免費、休館或沒有交通服務。",
+      "source": {
+        "id": "S09",
+        "title": "2026山谷燈光節",
+        "publisher": "交通部觀光署參山國家風景區管理處",
+        "url": "https://www.trimt-nsa.gov.tw/zh-tw/event/20469/",
+        "queried_on": "2026-12-05",
+        "updated_at": "2026-12-02",
+        "record_id": "20469",
+        "access_status": "已開啟公開原頁正文"
+      },
+      "evidence": [
+        {
+          "source_id": "S09",
+          "queried_on": "2026-12-05",
+          "supports": [
+            "name",
+            "region",
+            "features",
+            "activity_dates"
+          ],
+          "summary": "主辦頁內文分列谷關9/4至11/1、梨山12/5至翌年1/3；本筆僅取梨山場。場地列梨山賓館前廣場、遊客中心周邊及觀景台。"
+        }
+      ],
+      "queried_on": "2026-12-05",
+      "is_mock": false,
+      "pending_confirmation": [
+        "正式出發日與人數尚未指定；應於出發前複查臨時公告。",
+        "票種與價格、交通班次未完成專項核對，相關欄位保留 null。",
+        "個別旅客的行動能力、輪椅／推車動線及休息安排需再確認。"
+      ],
+      "promotion_status": "研究候選；非正式商品，出團條件待確認",
+      "field_evidence": {
+        "opening_hours": {
+          "source_id": "S09",
+          "queried_on": "2026-12-05",
+          "scope": "梨山光環境展期內的點燈時間，不適用谷關或其他場館。"
+        }
+      }
+    }
+  ]
+}

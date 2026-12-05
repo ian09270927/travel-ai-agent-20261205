@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "data_mode": "mock",
+  "is_mock": true,
+  "mock_notice": "僅供模擬商品，非正式售價或可訂購行程。目前尚無方案。",
+  "price_unit": "新台幣／每人／整趟",
+  "plans": []
+}

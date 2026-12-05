@@ -1,0 +1,231 @@
+{
+  "title": "AI 台灣旅遊情報員 × 智慧行程推薦網站",
+  "slide_count": 8,
+  "aspect_ratio": "16:9",
+  "reporting_period": "2026-11-30～2026-12-06",
+  "data_as_of": "2026-12-05",
+  "mode": "source-only",
+  "sources": {
+    "S01": "https://www.taiwan.net.tw/m1.aspx?id=A12-00221&sNo=0001016",
+    "S02": "https://www.taiwan.net.tw/m1.aspx?id=2488&sno=0001016",
+    "S03": "https://www.sunmoonlake.gov.tw/zh-tw/Attractions/Attractions?A=20&Id=78&P=1",
+    "S04": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_387000000a_000418",
+    "S05": "https://www.taiwan.net.tw/m1.aspx?id=2574&sNo=0001016",
+    "S06": "https://www.taiwan.net.tw/m1.aspx?id=A12-00229&sNo=0001016",
+    "S07": "https://www.taiwan.net.tw/m1.aspx?lid=081886&sNo=0001019",
+    "S08": "https://www.taiwan.net.tw/m1.aspx?lid=081708&sNo=0001019",
+    "S09": "https://www.trimt-nsa.gov.tw/zh-tw/event/20469/"
+  },
+  "slides": [
+    {
+      "section": "課程主題",
+      "title": "AI 台灣旅遊情報員",
+      "subtitle": "智慧行程推薦網站",
+      "layout": "cover",
+      "lead": "用每週情報，展開旅遊提案",
+      "items": [],
+      "notice": "親子、情侶、熟齡旅遊的內容與諮詢提案",
+      "sources": [],
+      "notes": "以有來源的情報展開旅遊提案。採2026-12-05研究快照，報導期間2026-11-30至12-06，內容截至12-05。",
+      "image": "slides/assets/gpt/slide-01-gpt.png",
+      "image_notice": "GPT生成示意，非景點實拍"
+    },
+    {
+      "section": "市場需求",
+      "title": "先理解旅客想怎麼旅行",
+      "subtitle": "需求假設，待訪談驗證",
+      "layout": "market",
+      "items": [
+        {
+          "heading": "親子",
+          "detail": "先問年齡與興趣",
+          "extra": "體驗條件再確認"
+        },
+        {
+          "heading": "情侶",
+          "detail": "先找共同喜好",
+          "extra": "地區與步調一起談"
+        },
+        {
+          "heading": "熟齡",
+          "detail": "先談步行與休息",
+          "extra": "依個別需求選動線"
+        }
+      ],
+      "notice": "需求訪談提案，尚無市場規模或客群統計",
+      "sources": [],
+      "notes": "依週報第2至5節的訪談建議整理，並非市場調查結果。請觀眾說明希望確認的個別偏好。",
+      "image": "slides/assets/gpt/slide-02-gpt.png",
+      "image_notice": "GPT生成示意，非景點實拍"
+    },
+    {
+      "section": "親子旅遊",
+      "title": "從孩子的好奇心出發",
+      "subtitle": "推薦方向，依年齡與興趣調整",
+      "layout": "family",
+      "items": [
+        {
+          "heading": "探索海洋",
+          "place": "國立海洋科技博物館",
+          "detail": "基隆，海洋展示與兒童體驗內容",
+          "extra": "年齡、場次與推車動線待確認"
+        },
+        {
+          "heading": "動手學科學",
+          "place": "國立自然科學博物館",
+          "detail": "臺中北區，自然科學與動手學習",
+          "extra": "展區、票種與休息安排待確認"
+        }
+      ],
+      "notice": "客群適合度為企劃推論，實際參與條件須另查",
+      "sources": [
+        "S01",
+        "S04"
+      ],
+      "notes": "海科館的兒童體驗不能延伸成所有年齡都可參加。科博館限臺中北區館本部。先問興趣，再確認指定展區及當日條件。",
+      "image": "slides/assets/gpt/slide-03-gpt.png",
+      "image_notice": "GPT生成示意，非景點實拍"
+    },
+    {
+      "section": "情侶旅遊",
+      "title": "從共同喜歡的風景開始",
+      "subtitle": "藝文散步提案，先選想去的地區",
+      "layout": "couple",
+      "items": [
+        {
+          "heading": "看展與建築",
+          "place": "奇美博物館",
+          "detail": "臺南仁德，藝術典藏與古典風格園區",
+          "extra": "票種、開放與特展規則待確認"
+        },
+        {
+          "heading": "倉庫裡的藝術",
+          "place": "駁二藝術特區",
+          "detail": "高雄鹽埕，倉庫群與公共藝術",
+          "extra": "當期展覽與步行安排待確認"
+        }
+      ],
+      "notice": "兩處是不同地區的選題，並非已核定的一日路線",
+      "sources": [
+        "S05",
+        "S06"
+      ],
+      "notes": "不預設每對情侶都偏好拍照。奇美館方參觀頁在原研究未取得正文，票價及臨時營運仍待查。",
+      "image": "slides/assets/gpt/slide-04-gpt.png",
+      "image_notice": "GPT生成示意，非景點實拍"
+    },
+    {
+      "section": "熟齡旅遊",
+      "title": "先談步調，再選景點",
+      "subtitle": "按興趣選點，逐段確認動線",
+      "layout": "senior",
+      "items": [
+        {
+          "heading": "湖畔短程停留",
+          "place": "向山行政暨遊客中心",
+          "detail": "南投魚池，湖景、建築與旅遊諮詢",
+          "extra": "實際動線與設施現況待確認"
+        },
+        {
+          "heading": "按主題分段參觀",
+          "place": "奇美博物館",
+          "detail": "臺南仁德，藝術與樂器等典藏",
+          "extra": "步行、輔具與休息需求待確認"
+        }
+      ],
+      "notice": "熟齡推薦不代表全程無障礙，需依個別需求評估",
+      "sources": [
+        "S03",
+        "S05"
+      ],
+      "notes": "向山有服務設施不等於所有周邊路線皆可通行。先詢問步行與輔具需求，再選實際動線。",
+      "image": "slides/assets/gpt/slide-05-gpt.png",
+      "image_notice": "GPT生成示意，非景點實拍"
+    },
+    {
+      "section": "推薦方案",
+      "title": "先選方向，再確認行程",
+      "subtitle": "規劃提案，天數與費用待確認",
+      "layout": "plans",
+      "items": [
+        {
+          "heading": "親子探索",
+          "place": "海科館／科博館擇一地區",
+          "detail": "依孩子興趣選主題"
+        },
+        {
+          "heading": "藝文散步",
+          "place": "奇美／駁二擇一地區",
+          "detail": "依共同偏好選場館"
+        },
+        {
+          "heading": "梨山賞燈",
+          "place": "2026-12-05 至 2027-01-03",
+          "detail": "僅梨山場，交通與動線待確認"
+        }
+      ],
+      "notice": "梨山為公告展期，異動須重查。方案尚未核價或確認可出團",
+      "sources": [
+        "S01",
+        "S04",
+        "S05",
+        "S06",
+        "S09"
+      ],
+      "notes": "是選題提案，非成團商品。梨山僅2026-12-05至2027-01-03，谷關場已於11月1日結束。大鵬灣仍待確認，不推薦參與。管樂節需逐場查核。",
+      "image": "slides/assets/gpt/slide-06-gpt.png",
+      "image_notice": "GPT生成示意，非景點實拍"
+    },
+    {
+      "section": "旅行社的專業優勢",
+      "title": "讓提案有依據、有交接",
+      "subtitle": "專業優勢提案，待建立並驗證",
+      "layout": "expertise",
+      "items": [
+        {
+          "heading": "情報可追溯",
+          "detail": "保留來源與查詢日期"
+        },
+        {
+          "heading": "先理解偏好",
+          "detail": "釐清日期、興趣與行動需求"
+        },
+        {
+          "heading": "確認後提案",
+          "detail": "逐項核價與確認服務條件"
+        }
+      ],
+      "notice": "建議流程，尚未證實旅行社實績、能力或交付成效",
+      "sources": [],
+      "notes": "依週報第5與7節提出流程型優勢。缺少業績、合作資源與成交率證據，全頁保留提案標示。",
+      "image": "slides/assets/gpt/slide-07-gpt.png",
+      "image_notice": "GPT生成示意，非景點實拍"
+    },
+    {
+      "section": "諮詢行動",
+      "title": "先說說，你想怎麼玩",
+      "subtitle": "整理偏好，供承辦人評估",
+      "layout": "cta",
+      "items": [
+        {
+          "heading": "旅伴與需求",
+          "detail": "同行年齡、步行與休息"
+        },
+        {
+          "heading": "日期與天數",
+          "detail": "可出發日與停留時間"
+        },
+        {
+          "heading": "地區與預算",
+          "detail": "每人整趟預算與喜好"
+        }
+      ],
+      "notice": "正式聯絡窗口待設定，本頁僅複製清單，不傳送或收件",
+      "sources": [],
+      "notes": "先整理去識別偏好。本頁沒有後端與聯絡窗口，複製動作不能顯示送出、收件或訂位成功。",
+      "image": "slides/assets/gpt/slide-08-gpt.png",
+      "image_notice": "GPT生成示意，非景點實拍"
+    }
+  ],
+  "render_mode": "gpt_raster_slides"
+}
