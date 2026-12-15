@@ -83,14 +83,14 @@ Travel-ai-Agent/
 
 所有主畫面皆使用內建image_gen生成，標示為情境示意，非景點實拍。來源沿用2026-12-05研究快照，沒有新增市場統計、實績或服務保證。第2張需求為假設，第6、7張為提案。手機可放大圖片或開啟文字面板。
 
-更新HTML可執行 `python scripts/build-image-slides.py`。圖片式PPTX建置腳本為scripts/build-image-pptx.mjs，使用本機bundled runtime；重建前使用新的輸出版本與驗收檔名，避免覆寫已交付檔案。scripts/build-slides.py保留舊文字版建置方式，非目前交付版本。
+更新HTML可執行 `python scripts/build-image-slides.py`。圖片式PPTX建置腳本為scripts/build-image-pptx.mjs，需安裝 Codex 桌面版的簡報執行環境及簡報工具。在根目錄執行 `node scripts/build-image-pptx.mjs`，會另存至 `.build/slides/gpt-隨機識別碼/delivery/travel-slides.pptx`。為避免 Windows 在輸出預覽圖後異常結束，重建只生成簡報與驗收資料。逐頁原圖可從 `slides/assets/gpt/` 開啟。若位置不同，可設定 `CODEX_RUNTIME_DEPS` 指向含 node、python 的 dependencies 目錄，以及 `CODEX_PRESENTATIONS_SKILL` 指向含 container_tools 的簡報技能目錄。scripts/build-slides.py保留舊文字版建置方式，非目前交付版本。
 
 已驗：Edge本機瀏覽器360／768／1440像素、切換、全螢幕、放大、文字面板、複製與8頁檢查，以及PPTX逐頁渲染與結構。未做原生PowerPoint、實體手機或正式發布驗收。
 
 
 ## GitHub版本保存
 
-本次目標為私人儲存庫 `ian09270927/travel-ai-agent-20261205`，保存2026-12-05版本。先前同名公開儲存庫 `travel-ai-agent` 為另一個10月版本，保持原狀。
+本專案於 2026-12-16 整理為公開版。儲存庫 `ian09270927/travel-ai-agent-20261205`，保存2026-12-05版本。先前同名公開儲存庫 `travel-ai-agent` 為另一個10月版本，保持原狀。
 
 上傳內容包含專案規則、來源研究、週報、HTML、8張GPT原圖、生成腳本、大綱及兩個最終交付檔。忽略本機建置、瀏覽器測試輸出、各期快照及私人／環境設定。詳細執行快照保留在本機content-runs/，不隨Git提交。
 
